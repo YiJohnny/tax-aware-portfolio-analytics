@@ -27,7 +27,7 @@ Using a hypothetical $100,000 equity portfolio benchmarked against the S&P 500 (
 
 ## Research Report & Notebook
 
-- [Full Research Report (PDF)](Project_%20Tax-Aware%20Portfolio%20Analytics%20%281%29.pdf)
+- [Full Research Report (PDF)](portfolio_analytics_report.pdf)
 - [Jupyter Notebook](portfolio.ipynb)
 
 ## Research Framework
